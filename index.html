@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>SL Climatização e Elétrica | Montes Claros - MG</title>
+<meta name="description" content="SL Climatização e Elétrica em Montes Claros - MG: instalação de ar-condicionado, manutenção preventiva e corretiva, higienização e instalações elétricas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0c1a2b;
+    --navy-2:#13263d;
+    --ice:#e9f1f6;
+    --paper:#f7f5f0;
+    --gold:#c2a36b;
+    --gold-2:#a88a54;
+    --text:#1d2733;
+    --muted:#5f6b78;
+    --line:rgba(12,26,43,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',sans-serif;color:var(--text);background:var(--paper);line-height:1.7;font-weight:400}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+  .demo-bar{background:var(--gold);color:var(--navy);text-align:center;font-size:.78rem;letter-spacing:.08em;padding:8px 16px;font-weight:600;text-transform:uppercase}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(12,26,43,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(194,163,107,.25)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{display:flex;flex-direction:column;line-height:1.1;color:#fff}
+  .brand b{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;letter-spacing:.04em}
+  .brand span{font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+  .menu{display:flex;gap:34px;align-items:center}
+  .menu a{color:#d6dde5;font-size:.86rem;letter-spacing:.06em;transition:color .2s}
+  .menu a:hover{color:var(--gold)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border:1px solid var(--gold);color:var(--gold);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:all .25s}
+  .btn:hover{background:var(--gold);color:var(--navy)}
+  .btn.solid{background:var(--gold);color:var(--navy)}
+  .btn.solid:hover{background:transparent;color:var(--gold)}
+  .menu .btn{padding:10px 22px}
+  .toggle{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+
+  .hero{background:radial-gradient(ellipse at 80% 20%,#1d3a5c 0%,var(--navy) 55%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border:1px solid rgba(194,163,107,.25);border-radius:50%}
+  .hero::before{content:"";position:absolute;right:-40px;top:-40px;width:360px;height:360px;border:1px solid rgba(194,163,107,.15);border-radius:50%}
+  .hero .wrap{padding-top:130px;padding-bottom:140px;position:relative;z-index:1}
+  .eyebrow{font-size:.74rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px}
+  .eyebrow::before{content:"";width:42px;height:1px;background:var(--gold)}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.08;margin:26px 0 26px;max-width:780px}
+  .hero h1 em{color:var(--gold);font-style:italic}
+  .hero p{color:#b9c4d0;max-width:560px;font-size:1.05rem;font-weight:300}
+  .hero .actions{margin-top:44px;display:flex;gap:18px;flex-wrap:wrap}
+
+  section{padding:120px 0}
+  .head{text-align:center;max-width:640px;margin:0 auto 70px}
+  .head .eyebrow{justify-content:center}
+  .head .eyebrow::after{content:"";width:42px;height:1px;background:var(--gold)}
+  .head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.1rem,4vw,3.1rem);line-height:1.15;margin-top:18px;color:var(--navy)}
+
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .card{padding:48px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;transition:background .3s}
+  .card:hover{background:var(--ice)}
+  .card .num{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--gold-2);letter-spacing:.1em}
+  .card svg{width:40px;height:40px;stroke:var(--navy);fill:none;stroke-width:1.3;margin:26px 0 22px}
+  .card h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.55rem;color:var(--navy);line-height:1.2;margin-bottom:12px}
+  .card p{color:var(--muted);font-size:.93rem}
+
+  .about{background:var(--navy);color:#fff}
+  .about .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .about h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.1rem,4vw,3.1rem);line-height:1.15;margin:18px 0 24px}
+  .about p{color:#b9c4d0;font-weight:300;margin-bottom:16px}
+  .about .panel{border:1px solid rgba(194,163,107,.35);padding:54px 48px;position:relative}
+  .about .panel::before{content:"";position:absolute;inset:14px;border:1px solid rgba(194,163,107,.15);pointer-events:none}
+  .about ul{list-style:none}
+  .about li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08);display:flex;gap:16px;align-items:center;font-size:.98rem}
+  .about li:last-child{border-bottom:0}
+  .about li::before{content:"";width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg);flex-shrink:0}
+
+  .cta{background:var(--ice);text-align:center}
+  .cta h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.3rem,5vw,3.6rem);color:var(--navy);line-height:1.1;margin:18px 0 18px}
+  .cta p{color:var(--muted);max-width:520px;margin:0 auto 40px}
+  .cta .btn{border-color:var(--navy);color:var(--navy)}
+  .cta .btn:hover{background:var(--navy);color:#fff}
+
+  .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:#fff}
+  .contact .info{padding:60px 54px}
+  .contact .info h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:2.4rem;color:var(--navy);margin:16px 0 34px;line-height:1.15}
+  .item{padding:20px 0;border-top:1px solid var(--line)}
+  .item small{display:block;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2);margin-bottom:6px;font-weight:600}
+  .item a,.item span{font-size:1rem;color:var(--text)}
+  .item a:hover{color:var(--gold-2)}
+  .contact iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35)}
+
+  footer{background:var(--navy);color:#8c99a7;padding:46px 0;font-size:.82rem}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  footer .brand b{font-size:1.35rem}
+
+  .wa{position:fixed;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:60;transition:transform .2s}
+  .wa:hover{transform:scale(1.07)}
+  .wa svg{width:30px;height:30px;fill:#fff}
+
+  @media(max-width:980px){
+    .services{grid-template-columns:repeat(2,1fr)}
+    .about .grid,.contact .grid{grid-template-columns:1fr}
+    .about .grid{gap:50px}
+  }
+  @media(max-width:760px){
+    .toggle{display:block}
+    .menu{position:absolute;top:78px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:10px 0 24px;display:none;border-bottom:1px solid rgba(194,163,107,.25)}
+    .menu.open{display:flex}
+    .menu a{padding:14px 0}
+    section{padding:84px 0}
+    .hero .wrap{padding-top:90px;padding-bottom:100px}
+    .services{grid-template-columns:1fr}
+    .contact .info{padding:44px 28px}
+    .about .panel{padding:40px 30px}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Proposta não oficial · Demonstração aguardando aprovação</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand"><b>SL</b><span>Climatização &amp; Elétrica</span></a>
+    <button class="toggle" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('open')">&#9776;</button>
+    <nav class="menu" onclick="this.classList.remove('open')">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a href="https://wa.me/5538988061296?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn">Orçamento</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="eyebrow">Montes Claros · MG</div>
+    <h1>Climatização e serviços elétricos com <em>cuidado</em> em cada detalhe.</h1>
+    <p>Instalação de ar-condicionado, manutenção preventiva e corretiva, higienização e instalações elétricas.</p>
+    <div class="actions">
+      <a href="https://wa.me/5538988061296?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn solid">Faça já seu orçamento</a>
+      <a href="#servicos" class="btn">Conheça os serviços</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Serviços</div>
+      <h2>O que a SL Climatização faz por você</h2>
+    </div>
+    <div class="services">
+      <div class="card">
+        <div class="num">01</div>
+        <svg viewBox="0 0 40 40"><rect x="4" y="9" width="32" height="13" rx="2"/><line x1="8" y1="18" x2="32" y2="18"/><path d="M12 27c0 3 2 3 2 6M20 27c0 3 2 3 2 6M28 27c0 3 2 3 2 6"/></svg>
+        <h3>Instalação de ar-condicionado</h3>
+        <p>Instalação do seu equipamento de ar-condicionado.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="6"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6M8.7 8.7l4.2 4.2M27.1 27.1l4.2 4.2M8.7 31.3l4.2-4.2M27.1 12.9l4.2-4.2"/></svg>
+        <h3>Manutenção preventiva e corretiva</h3>
+        <p>Manutenção preventiva e corretiva de aparelhos de ar-condicionado.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <svg viewBox="0 0 40 40"><path d="M20 5c6 8 10 13 10 19a10 10 0 0 1-20 0c0-6 4-11 10-19z"/><path d="M15 25a5 5 0 0 0 5 5"/></svg>
+        <h3>Higienização</h3>
+        <p>Higienização de aparelhos de ar-condicionado.</p>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <svg viewBox="0 0 40 40"><path d="M23 4L9 23h10l-3 13 15-20H21z"/></svg>
+        <h3>Instalações elétricas</h3>
+        <p>Serviços de instalações elétricas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Sobre</div>
+      <h2>SL Climatização e Elétrica</h2>
+      <p>Atendimento em climatização e serviços elétricos em Montes Claros, Minas Gerais.</p>
+      <p>Fale pelo WhatsApp e solicite seu orçamento.</p>
+    </div>
+    <div class="panel">
+      <ul>
+        <li>Instalação de ar-condicionado</li>
+        <li>Manutenção preventiva e corretiva</li>
+        <li>Higienização</li>
+        <li>Instalações elétricas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0">
+      <div class="eyebrow">Orçamento</div>
+      <h2>Faça já seu orçamento!</h2>
+      <p>Envie uma mensagem pelo WhatsApp contando o que você precisa.</p>
+      <a href="https://wa.me/5538988061296?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="grid">
+      <div class="info">
+        <div class="eyebrow">Contato</div>
+        <h2>Fale com a SL Climatização</h2>
+        <div class="item"><small>Telefone / WhatsApp</small><a href="https://wa.me/5538988061296" target="_blank" rel="noopener">(38) 98806-1296</a></div>
+        <div class="item"><small>Endereço</small><span>R. Zé do Piá, 256 - João Botelho<br>Montes Claros - MG, 39402-616</span></div>
+        <div class="item"><small>Instagram</small><a href="https://www.instagram.com/slclimatizacaoeeletrica/" target="_blank" rel="noopener">@slclimatizacaoeeletrica</a></div>
+      </div>
+      <iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.%20Z%C3%A9%20do%20Pi%C3%A1%2C%20256%20-%20Jo%C3%A3o%20Botelho%2C%20Montes%20Claros%20-%20MG%2C%2039402-616&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand"><b>SL Climatização</b></div>
+    <div>© SL Climatização e Elétrica · Montes Claros - MG</div>
+    <div>Proposta não oficial de site</div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5538988061296?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.2.6 4.4 1.7 6.3L3 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.1-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.8 10.8 10.6S22 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+</body>
+</html>
